@@ -10,5 +10,6 @@
     <my-nvim>
     <lazygit>
     <games/steam>
+    <ssh-server>
   ];
 }
