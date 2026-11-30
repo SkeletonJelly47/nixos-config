@@ -7,7 +7,7 @@
         settings = {
           PasswordAuthentication = false;
           PermitRootLogin = "no";
-          MaxAuthTries = 3;
+          # MaxAuthTries = 3;
           # PerSourcePenalties = "crash:3600s authfail:3600s max:86400s";
         };
       };
@@ -22,7 +22,7 @@
     }: {
       # todo: parametrize host name
       programs.ssh.extraConfig = ''
-        Host mikko-nas
+        Host nas
           Hostname 192.168.1.117
           Port 22
       '';
