@@ -1,4 +1,8 @@
-{den, inputs, ...}: {
+{
+  den,
+  inputs,
+  ...
+}: {
   den.aspects.kone.nixos = {pkgs, ...}: {
     nix.settings.experimental-features = ["nix-command" "flakes"];
     nix.settings.trusted-users = ["root" "mikko5"];
@@ -54,7 +58,6 @@
       nix-inspect
       nixd
       alejandra
-      nvd
       cachix
 
       ungoogled-chromium

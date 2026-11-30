@@ -47,7 +47,6 @@
       nix-inspect
       nixd
       alejandra
-      nvd
       cachix
       devenv
 
