@@ -25,6 +25,8 @@
         Host nas
           Hostname 192.168.1.117
           Port 22
+          User mikko-nas
+          IdentityFile ~/.ssh/kone-nas
       '';
     };
   };
