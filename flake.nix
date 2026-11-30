@@ -25,6 +25,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     nvim-flake.url = "github:SkeletonJelly47/nvim-flake";
+    solaar.url = "github:Svenum/Solaar-Flake/main";
     yeetmouse = {
       url = "github:SkeletonJelly47/YeetMouse/26311fcaf3b7db1e35ddd2721171b90b13f33f9a?dir=nix";
       inputs.nixpkgs.follows = "nixpkgs";

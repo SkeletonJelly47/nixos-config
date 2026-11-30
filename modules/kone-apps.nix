@@ -28,5 +28,6 @@
     <audacity>
     <bluetooth>
     <docker>
+    <solaar>
   ];
 }
