@@ -20,7 +20,12 @@
       user,
       ...
     }: {
-      # programs.ssh
+      # todo: parametrize host name
+      programs.ssh.extraConfig = ''
+        Host mikko-nas
+          Hostname 192.168.1.117
+          Port 22
+      '';
     };
   };
 }

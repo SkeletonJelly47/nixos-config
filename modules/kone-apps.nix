@@ -29,5 +29,6 @@
     <bluetooth>
     <docker>
     <solaar>
+    <ssh-client>
   ];
 }
