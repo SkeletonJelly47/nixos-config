@@ -18,5 +18,5 @@ A flake based NixOS configuration using ~~`flake-parts`~~ `den`.
 - [x] Fix yeetmouse Y sens multiplier
 - [x] old machine into server
   - [ ] immich
-  - [ ] plex
+  - [ ] jellyfin
   - [ ] heaper
