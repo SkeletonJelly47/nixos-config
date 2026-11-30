@@ -12,8 +12,11 @@ A flake based NixOS configuration using ~~`flake-parts`~~ `den`.
       [keep it editable?](https://github.com/feel-co/hjem/issues/113#issuecomment-3959359191)
 - [ ] cool color scheme
 - [ ] pipewire automatic signal chain for microphone
-- [ ] Chromium bookmarks
+- [ ] Chromium bookmarks `.config/chromium/Default/Bookmarks`
 - [ ] [Chromium extensions](https://github.com/nix-community/home-manager/issues/2585)
 - [ ] Projectplus appimage as package
-- [ ] Fix yeetmouse Y sens multiplier
-- [ ] old machine into server
+- [x] Fix yeetmouse Y sens multiplier
+- [x] old machine into server
+  - [ ] immich
+  - [ ] plex
+  - [ ] heaper
