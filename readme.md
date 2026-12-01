@@ -17,6 +17,8 @@ A flake based NixOS configuration using ~~`flake-parts`~~ `den`.
 - [ ] Projectplus appimage as package
 - [x] Fix yeetmouse Y sens multiplier
 - [x] old machine into server
+  - [ ] disko
+  - [ ] mergerfs + snapraid?
   - [ ] immich
   - [ ] jellyfin
   - [ ] heaper
