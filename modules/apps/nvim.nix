@@ -9,6 +9,10 @@
 
   #todo: rename aspect
   den.aspects.my-nvim = {host, ...}: {
-    os.environment.systemPackages = [inputs.nvim-flake.packages."${host.system}".default];
+    os.environment = {
+      systemPackages = [inputs.nvim-flake.packages."${host.system}".default];
+      variables.EDITOR = "nvim";
+      variables.VISUAL = "nvim";
+    };
   };
 }
