@@ -30,5 +30,6 @@
     <docker>
     <solaar>
     <ssh-client>
+    <secret-management>
   ];
 }
