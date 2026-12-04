@@ -15,7 +15,7 @@
     <games/steam>
     <games/non-steam>
     <games/small>
-    <yeetmouse>
+    # <yeetmouse>
     <bg3>
     <retroarch>
     <archipelago>
