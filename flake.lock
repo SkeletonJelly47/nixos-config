@@ -526,18 +526,17 @@
       },
       "locked": {
         "dir": "nix",
-        "lastModified": 1795284215,
-        "narHash": "sha256-v4Kd3/457Gq7ZzRMik9jd4L1jqDMxcVO51j76kF6ed8=",
+        "lastModified": 1796406630,
+        "narHash": "sha256-yhFsDjWZhFSfEzrhR/8/n1/qyxfYJMTSOQQ2wqNWDRY=",
         "owner": "SkeletonJelly47",
         "repo": "YeetMouse",
-        "rev": "26311fcaf3b7db1e35ddd2721171b90b13f33f9a",
+        "rev": "8a58fb50f866ab6f0bcd733107403dfd78a27bb3",
         "type": "github"
       },
       "original": {
         "dir": "nix",
         "owner": "SkeletonJelly47",
         "repo": "YeetMouse",
-        "rev": "26311fcaf3b7db1e35ddd2721171b90b13f33f9a",
         "type": "github"
       }
     }
