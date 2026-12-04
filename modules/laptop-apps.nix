@@ -7,7 +7,7 @@
     <plasma>
     <kitty>
     <my-nvim>
-    # <obs-studio>
+    <obs-studio>
     # <music/streaming>
     <lazygit>
     <games/steam>
