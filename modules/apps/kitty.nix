@@ -7,7 +7,7 @@
     };
 
     provides.to-users.hjem.files.".config/kitty/kitty.conf".text = ''
-      font_size 20
+      font_size 16
     '';
   };
 }
