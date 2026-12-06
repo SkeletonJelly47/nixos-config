@@ -7,6 +7,7 @@ A flake based NixOS configuration using ~~`flake-parts`~~ `den`.
 
 ## TODO
 
+- [ ] fix pipewire deprecations
 - [ ] secrets with nix-secrets, see `builtins.fetchGit` to get secret repo
 - [ ] `bootvine`
 - [ ] Krita preferences / dotfiles `.local/share/krita/shortcuts`
@@ -23,3 +24,17 @@ A flake based NixOS configuration using ~~`flake-parts`~~ `den`.
   - [ ] immich
   - [ ] jellyfin
   - [ ] heaper
+
+## DE
+
+- [ ] Noctalia
+  - [x] noctalia-greeter
+  - [x] umbriel
+  - [x] luciole
+  - [x] shell
+  - [ ] Spectacle
+  - [ ] Okular
+  - [ ] Kate
+  - [ ] Yazi
+  - [ ] KCalc (dark mode)
+- [x] Mango
