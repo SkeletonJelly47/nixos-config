@@ -1,0 +1,63 @@
+{
+  den,
+  inputs,
+  ...
+}: {
+  flake-file.inputs = {
+    umbriel.url = "github:noctalia-dev/umbriel";
+    luciole.url = "github:noctalia-dev/luciole";
+    noctalia-greeter = {
+      url = "github:noctalia-dev/noctalia-greeter";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+  };
+
+  den.aspects.noctalia = {
+    shell = {
+      nixos = {
+        programs.noctalia = {
+          enable = true;
+          recommendedServices.enable = true;
+          systemd.enable = true;
+          # launch_apps_as_systemd_services ?
+        };
+
+        nix.settings = {
+          extra-substituters = ["https://noctalia.cachix.org"];
+          extra-trusted-public-keys = ["noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="];
+        };
+      };
+    };
+
+    umbriel = {
+      nixos = {
+        imports = [inputs.umbriel.nixosModules.default];
+
+        programs.umbriel.enable = true;
+      };
+    };
+
+    luciole.nixos = {
+      imports = [inputs.luciole.nixosModules.default];
+      programs.luciole.enable = true;
+      services.gvfs.enable = true;
+
+      # todo: as file picker https://docs.noctalia.dev/luciole/file-picker/?section=file-picker-on-nixos#file-picker-on-nixos
+    };
+
+    noctalia-greeter.nixos = {pkgs, ...}: {
+      imports = [inputs.noctalia-greeter.nixosModules.default];
+
+      services.displayManager.noctalia-greeter = {
+        enable = true;
+        settings = {
+          cursor = {
+            theme = "Bibata-Modern-Ice";
+            size = 24;
+            path = pkgs.bibata-cursors;
+          };
+        };
+      };
+    };
+  };
+}

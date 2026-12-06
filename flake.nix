@@ -16,6 +16,7 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     import-tree.url = "github:denful/import-tree";
+    luciole.url = "github:noctalia-dev/luciole";
     mangobar.url = "github:mangowm/mangobar";
     mangowm = {
       url = "github:mangowm/mango";
@@ -25,7 +26,12 @@
     nix-secrets.url = "git+https://codeberg.org/unnamed-systems/nix-secrets";
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
+    noctalia-greeter = {
+      url = "github:noctalia-dev/noctalia-greeter";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     nvim-flake.url = "github:SkeletonJelly47/nvim-flake";
+    umbriel.url = "github:noctalia-dev/umbriel";
     yeetmouse = {
       url = "github:SkeletonJelly47/YeetMouse/?dir=nix";
       inputs.nixpkgs.follows = "nixpkgs";
