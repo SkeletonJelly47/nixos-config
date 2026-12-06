@@ -32,7 +32,7 @@ files = []
 # Turn this off to run your own manager, such as xsettingsd.
 # xwayland_xsettings = false
 # Select the monitor X11 games use as primary, using a connector or monitor identity from `umbriel outputs`.
-# xwayland_primary_output = "DP-1"
+xwayland_primary_output = "DP-4"
 # NVIDIA outputs without explicit synchronization wait for GPU rendering by default.
 # Disable this workaround if it causes stuttering or frame drops.
 # nvidia_sync_workaround = false
@@ -74,6 +74,22 @@ files = []
 # sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
 # color_profile = "edid" # Or an ICC path. sdr_gamut = "srgb" enables SDR LUT mapping and optional vcgt calibration.
 # sdr_gamut = "srgb" # Map untagged SDR into the panel gamut; "native" stages no mapping.
+
+[output.HDMI-A-3]
+mode = "1920x1080@60"
+position = [0, 0]
+
+[output.DP-4]
+mode = "2560x1440@239.970001"
+position = [1920, 0]
+vrr = "fullscreen"
+hdr = "auto"
+scale = 1.25
+focus_at_startup = true
+
+[output.DVI-D-1]
+mode = "1920x1080@60"
+position = [3968, 0] # 3072/3840*2560+1920, even though scale is 1.25x, "logical unit" coords must be 0.8x
 
 # ==============================================================================
 # Appearance

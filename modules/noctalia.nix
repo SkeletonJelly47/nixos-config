@@ -36,6 +36,7 @@
       };
 
       provides.to-users.hjem = {
+        # todo: Use nix syntax, so keybinds/monitor settings can be seperated into own aspects
         files.".config/umbriel/config.toml".source = ./umbriel-config/config.toml;
 
         # imports = [inputs.umbriel.hjemModules.default];
