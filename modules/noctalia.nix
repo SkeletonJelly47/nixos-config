@@ -32,8 +32,31 @@
     umbriel = {
       nixos = {
         imports = [inputs.umbriel.nixosModules.default];
-
         programs.umbriel.enable = true;
+      };
+
+      provides.to-users.hjem = {
+        files.".config/umbriel/config.toml".source = ./umbriel-config/config.toml;
+
+        # imports = [inputs.umbriel.hjemModules.default];
+
+        # programs.umbriel = {
+        #   enable = true;
+        #   settings = {
+        #     general.autostart = ["noctalia"];
+        #     layout.gap = 5;
+        #     input.keyboard = {
+        #       numlock_toggle = true;
+        #       layout = "fi";
+        #     };
+
+        #     keybinds = {
+        #       "Mod+Return" = "spawn kitty";
+        #       "Mod+Q" = "window-close";
+        #       "Mod" = "spawn noctalia msg panel-toggle launcher";
+        #     };
+        #   };
+        # };
       };
     };
 
