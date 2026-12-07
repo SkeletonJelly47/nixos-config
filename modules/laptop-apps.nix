@@ -17,5 +17,6 @@
     <shell-alias>
     <bluetooth>
     <paint/krita>
+    <docker>
   ];
 }
