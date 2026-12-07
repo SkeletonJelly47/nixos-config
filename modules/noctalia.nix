@@ -22,6 +22,8 @@
           # launch_apps_as_systemd_services ?
         };
 
+        # todo: noctalia config, toml or hjem?
+
         nix.settings = {
           extra-substituters = ["https://noctalia.cachix.org"];
           extra-trusted-public-keys = ["noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="];
