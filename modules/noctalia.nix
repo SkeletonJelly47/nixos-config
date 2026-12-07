@@ -29,36 +29,41 @@
       };
     };
 
-    umbriel = {
+    umbriel = {host, ...}: {
       nixos = {
         imports = [inputs.umbriel.nixosModules.default];
         programs.umbriel.enable = true;
       };
 
-      provides.to-users.hjem = {
+      provides.to-users.hjem =
         # todo: Use nix syntax, so keybinds/monitor settings can be seperated into own aspects
-        files.".config/umbriel/config.toml".source = ./umbriel-config/config.toml;
+        let
+          umbriel-config =
+            if host.name == "kone"
+            then ./umbriel-config/config.toml
+            else ./umbriel-config/config-laptop.toml;
+        in {
+          files.".config/umbriel/config.toml".source = umbriel-config;
+        };
+      # imports = [inputs.umbriel.hjemModules.default];
 
-        # imports = [inputs.umbriel.hjemModules.default];
+      # programs.umbriel = {
+      #   enable = true;
+      #   settings = {
+      #     general.autostart = ["noctalia"];
+      #     layout.gap = 5;
+      #     input.keyboard = {
+      #       numlock_toggle = true;
+      #       layout = "fi";
+      #     };
 
-        # programs.umbriel = {
-        #   enable = true;
-        #   settings = {
-        #     general.autostart = ["noctalia"];
-        #     layout.gap = 5;
-        #     input.keyboard = {
-        #       numlock_toggle = true;
-        #       layout = "fi";
-        #     };
-
-        #     keybinds = {
-        #       "Mod+Return" = "spawn kitty";
-        #       "Mod+Q" = "window-close";
-        #       "Mod" = "spawn noctalia msg panel-toggle launcher";
-        #     };
-        #   };
-        # };
-      };
+      #     keybinds = {
+      #       "Mod+Return" = "spawn kitty";
+      #       "Mod+Q" = "window-close";
+      #       "Mod" = "spawn noctalia msg panel-toggle launcher";
+      #     };
+      #   };
+      # };
     };
 
     luciole.nixos = {

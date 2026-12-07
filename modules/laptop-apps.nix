@@ -4,7 +4,7 @@
   ...
 }: {
   den.aspects.laptop.includes = [
-    <plasma>
+    <noctalia/_>
     <kitty>
     <my-nvim>
     <obs-studio>
