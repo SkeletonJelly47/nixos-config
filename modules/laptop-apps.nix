@@ -8,7 +8,7 @@
     <kitty>
     <my-nvim>
     <obs-studio>
-    # <music/streaming>
+    <music/streaming>
     <lazygit>
     <games/steam>
     <games/small>
