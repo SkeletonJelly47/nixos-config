@@ -127,6 +127,9 @@
               repeat = false;
             };
             "Mod+Tab" = "scratchpad-focus-next";
+
+            # Cheatsheet
+            "Mod+0" = "cheatsheet-toggle";
           };
         };
       };
