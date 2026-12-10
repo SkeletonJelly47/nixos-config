@@ -1,5 +1,5 @@
 {den, ...}: {
-  den.aspects.common-keybinds = {
+  den.aspects.keybinds-common = {
     # todo: should include to a user, instead via host -> provides.to-users?
     provides.to-users.hjem = {
       programs.umbriel = {
