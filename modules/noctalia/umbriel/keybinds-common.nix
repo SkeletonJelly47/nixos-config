@@ -4,8 +4,6 @@
     provides.to-users.hjem = {
       programs.umbriel = {
         settings = {
-          general.autostart = ["noctalia"];
-          layout.gap = 5;
           keybinds = {
             # Applications and session
             "Mod+Return" = {

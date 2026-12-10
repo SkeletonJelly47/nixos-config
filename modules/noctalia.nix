@@ -39,7 +39,10 @@
 
       provides.to-users.hjem = {
         imports = [inputs.umbriel.hjemModules.default];
-        programs.umbriel.enable = true;
+        programs.umbriel = {
+          enable = true;
+          settings.general.autostart = ["noctalia"];
+        };
       };
     };
 
