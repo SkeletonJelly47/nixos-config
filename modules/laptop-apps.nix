@@ -5,6 +5,7 @@
 }: {
   den.aspects.laptop.includes = [
     <noctalia/_>
+    <common-keybinds>
     <kitty>
     <my-nvim>
     <obs-studio>
