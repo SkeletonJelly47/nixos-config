@@ -5,7 +5,9 @@
 }: {
   den.aspects.laptop.includes = [
     <noctalia/_>
+    # todo: figure out mechanism to include umbriel config pieces nicely
     <common-keybinds>
+    <monitors>
     <kitty>
     <my-nvim>
     <obs-studio>
