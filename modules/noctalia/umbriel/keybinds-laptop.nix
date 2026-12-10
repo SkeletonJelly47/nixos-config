@@ -3,6 +3,14 @@
     provides.to-users.hjem = {
       programs.umbriel = {
         settings = {
+          input = {
+            touch.enabled = true;
+            touchpad.gestures.four_finger = {
+              up = "overview";
+              down = "overview_spread";
+            };
+          };
+
           keybinds = {
             # Media, volume and brightness keys from any input device, routed through the
             # Noctalia shell so its OSDs show. Safe while the session is locked.
