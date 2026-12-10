@@ -7,6 +7,7 @@
     <noctalia/_>
     # todo: figure out mechanism to include umbriel config pieces nicely
     <keybinds-common>
+    <keybinds-laptop>
     <monitors>
     <kitty>
     <my-nvim>
