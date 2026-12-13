@@ -132,7 +132,7 @@
             "Mod+0" = "cheatsheet-toggle";
 
             # Screenshot
-            "Ctrl+Shift+4" = "spawn noctalia msg screenshot-region";
+            "Ctrl+Shift+4" = "spawn noctalia msg screenshot-region --annotate";
             "Ctrl+Shift+5" = "spawn noctalia msg screenshot-window";
           };
         };
