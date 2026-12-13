@@ -22,5 +22,6 @@
     <bluetooth>
     <paint/krita>
     <docker>
+    <utils/_>
   ];
 }

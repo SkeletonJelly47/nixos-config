@@ -34,9 +34,9 @@ A flake based NixOS configuration using ~~`flake-parts`~~ `den`.
     - [ ] increase/decrease window width bind
   - [x] luciole
   - [x] shell
-  - [ ] Spectacle
-  - [ ] Okular
-  - [ ] Kate
+  - [x] Gwenview
+  - [x] Okular
+  - [x] Kate
   - [ ] Yazi
   - [ ] KCalc (dark mode)
 - [x] Mango
