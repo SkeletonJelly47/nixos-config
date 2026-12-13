@@ -82,6 +82,8 @@
             "Mod+Alt+Left" = "column-focus-tab-previous";
             "Mod+WheelUp" = "window-focus-left";
             "Mod+WheelDown" = "window-focus-right";
+            "Mod+Shift+WheelUp" = "workspace-previous";
+            "Mod+Shift+WheelDown" = "workspace-next";
             # Magnify the output under the pointer, following it.
             "Mod+Ctrl+WheelUp" = "zoom-in";
             "Mod+Ctrl+WheelDown" = "zoom-out";
