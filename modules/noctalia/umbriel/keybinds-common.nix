@@ -133,6 +133,7 @@
 
             # Screenshot
             "Ctrl+Shift+4" = "spawn noctalia msg screenshot-region";
+            "Ctrl+Shift+5" = "spawn noctalia msg screenshot-window";
           };
         };
       };
