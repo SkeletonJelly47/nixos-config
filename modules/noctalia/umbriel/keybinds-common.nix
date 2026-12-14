@@ -55,6 +55,10 @@
               repeat = false;
             };
             "Mod+F" = {
+              action = "window-toggle-windowed-fullscreen";
+              repeat = false;
+            };
+            "Mod+Shift+F" = {
               action = "window-toggle-fullscreen";
               repeat = false;
             };
