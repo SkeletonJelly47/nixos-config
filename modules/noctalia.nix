@@ -46,12 +46,33 @@
       };
     };
 
-    luciole.nixos = {
-      imports = [inputs.luciole.nixosModules.default];
-      programs.luciole.enable = true;
-      services.gvfs.enable = true;
+    luciole = {
+      nixos = {
+        imports = [inputs.luciole.nixosModules.default];
+        services.gvfs.enable = true;
+        programs.luciole.enable = true;
 
-      # todo: as file picker https://docs.noctalia.dev/luciole/file-picker/?section=file-picker-on-nixos#file-picker-on-nixos
+        # todo: as file picker https://docs.noctalia.dev/luciole/file-picker/?section=file-picker-on-nixos#file-picker-on-nixos
+      };
+
+      provides.to-users.hjem = {
+        imports = [inputs.luciole.hjemModules.default];
+
+        programs.luciole = {
+          enable = true;
+          settings = {
+            browser = {
+              remember_folder_views = true;
+              single_click_location_edit = true;
+              switch_to_new_tab = false;
+              restore_last_window = true;
+              typing_mode = "filter";
+              expandable_folders = true;
+              chooser_start_folder = "last";
+            };
+          };
+        };
+      };
     };
 
     noctalia-greeter.nixos = {pkgs, ...}: {
