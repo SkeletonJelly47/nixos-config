@@ -13,6 +13,7 @@
     <music/streaming>
     <music/local>
     <lazygit>
+    <discord>
     <games/steam>
     <games/non-steam>
     <games/small>

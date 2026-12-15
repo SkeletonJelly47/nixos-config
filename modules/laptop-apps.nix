@@ -14,6 +14,7 @@
     <obs-studio>
     <music/streaming>
     <lazygit>
+    <discord>
     <games/steam>
     <games/small>
     # <retroarch>

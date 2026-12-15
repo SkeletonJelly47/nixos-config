@@ -57,8 +57,6 @@
       ffmpeg
       vlc
 
-      discord
-
       yt-dlp
       kdePackages.kcalc
       kdePackages.kclock
