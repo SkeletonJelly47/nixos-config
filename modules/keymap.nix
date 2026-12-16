@@ -5,6 +5,6 @@
       variant = "nodeadkeys";
     };
 
-    console.keyMap = "fi";
+    console.useXkbConfig = true;
   };
 }
