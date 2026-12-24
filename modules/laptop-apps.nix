@@ -24,5 +24,6 @@
     <paint/krita>
     <docker>
     <utils/_>
+    <videoedit>
   ];
 }
