@@ -24,11 +24,6 @@
         enable = true;
         # libraries = with pkgs [ ];
       };
-
-      # appimage = {
-      #   enable = true;
-      #   binfmt = true;
-      # };
     };
 
     # Allow unfree packages

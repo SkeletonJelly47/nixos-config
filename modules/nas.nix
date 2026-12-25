@@ -25,11 +25,6 @@
       nix-ld = {
         enable = true;
       };
-
-      # appimage = {
-      #   enable = true;
-      #   binfmt = true;
-      # };
     };
 
     nixpkgs.config.allowUnfree = true;
