@@ -25,5 +25,6 @@
     <docker>
     <utils/_>
     <videoedit>
+    <kalapaint>
   ];
 }
