@@ -15,7 +15,7 @@
   };
 in
   appimageTools.wrapType2 {
-    inherit pname version src appimageContents;
+    inherit pname version src;
 
     extraPkgs = pkgs:
       with pkgs; [
@@ -32,11 +32,6 @@ in
         dbus
       ];
 
-    # extraInstallCommands = ''
-    #   substituteInPlace $out/share/applications/${pname}.desktop \
-    #     --replace-fail 'Exec=AppRun' 'Exec=${meta.mainProgram}'
-    # '';
-
     extraInstallCommands = ''
       install -m 444 -D ${appimageContents}/${pname}.desktop \
         $out/share/applications/${pname}.desktop
@@ -45,16 +40,12 @@ in
         $out/share/icons/hicolor/256x256/apps/${pname}.png
     '';
 
-    # substituteInPlace $out/share/applications/${pname}.desktop \
-    #   --replace-fail 'Exec=AppRun' 'Exec=${pname}'
-
     meta = {
       description = "Kala Paint";
       homepage = "https://kalapaint.app/index.php";
       downloadPage = "https://kalapaint.app/index.php?page=buy";
       license = lib.licenses.unfree;
       sourceProvenance = with lib.sourceTypes; [binaryNativeCode];
-      # maintainers = with lib.maintainers; [onny];
       platforms = ["x86_64-linux"];
       mainProgram = pname;
     };
