@@ -41,7 +41,7 @@ in
     '';
 
     meta = {
-      description = "Kala Paint";
+      description = "Built by artists for artists";
       homepage = "https://kalapaint.app/index.php";
       downloadPage = "https://kalapaint.app/index.php?page=buy";
       license = lib.licenses.unfree;
