@@ -4,8 +4,8 @@
   ...
 }: {
   den.aspects.kone.includes = [
-    # <plasma>
     <noctalia/_>
+    <keybinds-common>
     <kitty>
     <shell-alias>
     <my-nvim>
