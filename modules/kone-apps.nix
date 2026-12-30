@@ -6,6 +6,7 @@
   den.aspects.kone.includes = [
     <noctalia/_>
     <keybinds-common>
+    <monitors>
     <kitty>
     <shell-alias>
     <my-nvim>
